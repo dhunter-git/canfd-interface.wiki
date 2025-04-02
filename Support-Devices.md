@@ -33,6 +33,7 @@ ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
 * ETAS BOA EBI-IP v2.41.0 20240725 : https://www.etas.com/ww/ko/downloads/?path=%2Fproducts_ES500&page=1&order=asc&layout=table
   * BOA : Basic OpenAPI
   * EBI-IP : ECU and Bus interface packages
-  * Can Delivery said in BOA Users Guide.pdf : BOA_EBI_Distribution_Package_Installer_x86.exe / BOA_EBI_IP_Installer_x86.exe
+  * Can Delivery said in BOA Users Guide.pdf
+  * by BOA_EBI_Distribution_Package_Installer_x86/x64.exe or EBI-IP
 
 reference : https://github.com/rbei-etas/busmaster/wiki/Hardware-support
