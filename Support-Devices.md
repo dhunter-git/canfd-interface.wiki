@@ -29,6 +29,7 @@ ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
 * VECTOR XL Driver Library 24.40.32 : https://www.vector.com/int/en/download/xl-driver-library/
   * Redistribute prohibited : [[Vector TERMS OF USE for Free Software|https://cdn.vector.com/cms/content/corporate/terms-and-conditions/Vector_Terms_of_Use_for_Free_Software.pdf]]
 * Intrepid libicsneo (git rolling) : https://github.com/intrepidcs/libicsneo
+  * Binary redistribute with copyright notice : [[LICENSE file|https://github.com/intrepidcs/libicsneo/blob/master/LICENSE]]
 * ETAS BOA EBI-IP v2.41.0 20240725 : https://www.etas.com/ww/ko/downloads/?path=%2Fproducts_ES500&page=1&order=asc&layout=table
   * BOA : Basic OpenAPI
   * EBI-IP : ECU and Bus interface packages
