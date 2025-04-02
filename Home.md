@@ -33,4 +33,4 @@ ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
 * VECTOR XL Driver Library 24.40.32 : https://www.vector.com/int/en/download/xl-driver-library/
 * Intrepid libicsneo (git rolling) : https://github.com/intrepidcs/libicsneo
 
-reference : https://github.com/rbei-etas/busmaster/wiki/Hardware-support#etas
+reference : https://github.com/rbei-etas/busmaster/wiki/Hardware-support
