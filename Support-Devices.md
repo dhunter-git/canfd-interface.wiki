@@ -1,4 +1,4 @@
-다음과 같은 순서로 호환성을 개발할 예정입니다.
+다음과 같은 순서로 호환성을 개발할 예정입니다. 아래는 현 시점에서 CAN-FD 를 지원하는 거의 대부분의 대형 업체 목록입니다.
 | Country | Device Maker | Unit name | Price | Description |
 | --- | --- | --- | --- | --- |
 | Germany | PEAK-System | PCAN-USB FD | 270 EUR | I have it! |
