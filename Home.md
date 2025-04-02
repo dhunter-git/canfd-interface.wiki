@@ -1,0 +1,36 @@
+Welcome to the canfd-hwinterface-api wiki.
+
+저는 한국 개발자이며 한글로 쓰겠습니다. if you cannot read korean, use https://translate.google.com/ or similar service.
+
+이 프로젝트는 범용 프로젝트로서, PEAK, Kvaser, VECTOR, INTREPID 사의 USB - to - CAN-FD interface 를 대상으로 개발합니다.
+개발 환경은 기본적으로 Visual Studio 2022 Community Edition 과 Windows 11 64bit 환경을 우선합니다.
+
+다음과 같은 순서로 호환성을 개발할 예정입니다.
+| Country | Device Maker | Unit name | Price | Description |
+| --- | --- | --- | --- | --- |
+| Germany | PEAK-System | PCAN-USB FD | 270 EUR | I have it! |
+| Sweden | Kvaser | Leaf v3 | 407 USD | |
+| Germany | VECTOR Informatik | VN1610 | 1895 USD | non-official price |
+| US | Intrepid Control System | VALUECAN 4-2A | 320 USD | |
+
+Intrepid의 장비가 저렴하지만, 한번도 사용해본 적이 없고 API가 rolling stage 상태로 개발 우선 순위가 다소 낮습니다.
+
+ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
+그러나 Busmaster의 HW 지원 주석에 보면 CAN-FD를 Open Source 에는 제공하지 않는다고 되어있습니다.
+추가로 EBI-IP 자체가 CAN 외에도 다양한 인터페이스를 지원하다보니 지나치게 복잡합니다.
+
+
+각 회사의 드라이버들은 다음 링크에서 받을 수 있습니다. 문서 작성 시점 최신 버전도 같이 기재합니다.
+* PEAK Device driver 4.6.1 : https://www.peak-system.com/PCAN-USB-FD.365.0.html?&L=1
+하단의 Downloads -> Device driver setup for windows
+* Kvaser Drivers 5.48.995 : https://kvaser.com/download/
+* Vector Driver Setup 25.10.0 : https://www.vector.com/int/en/download/vector-driver-setup-25-10-0-for-windows-10-and-11/
+* Intrepid Product Drivers : https://intrepidcs.com/support/support-resources/
+
+각 회사의 API는 다음 링크에서 받을 수 있습니다.
+* PEAK PCAN-Basic V4.10.0.964 : https://www.peak-system.com/PCAN-Basic.239.0.html?&L=1
+* Kvaser CANlib SDK 5.48.995 : https://kvaser.com/developer/canlib-sdk/
+* VECTOR XL Driver Library 24.40.32 : https://www.vector.com/int/en/download/xl-driver-library/
+* Intrepid libicsneo (git rolling) : https://github.com/intrepidcs/libicsneo
+
+reference : https://github.com/rbei-etas/busmaster/wiki/Hardware-support#etas
