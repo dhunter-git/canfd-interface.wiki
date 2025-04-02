@@ -20,7 +20,8 @@ ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
 추가로 EBI-IP 자체가 CAN 외에도 다양한 인터페이스를 지원하다보니 지나치게 복잡합니다.
 
 
-각 회사의 드라이버들은 다음 링크에서 받을 수 있습니다. 문서 작성 시점 최신 버전도 같이 기재합니다.
+각 회사의 드라이버들은 다음 링크에서 받을 수 있습니다. 문서 작성 시점 최신 버전도 같이 기재합니다. 
+대부분의 라이선스가 재배포를 금지하고 있기 때문에 링크로 남깁니다.
 * PEAK Device driver 4.6.1 : https://www.peak-system.com/PCAN-USB-FD.365.0.html?&L=1
 하단의 Downloads -> Device driver setup for windows
 * Kvaser Drivers 5.48.995 : https://kvaser.com/download/
