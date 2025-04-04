@@ -18,6 +18,15 @@ ETAS는 ES582.1 에서 CAN-FD를 하드웨어적으로 지원합니다.
 
 EBI-IP가 x64 전용이다보니 개발도 일단 x64를 위주로 진행할 생각입니다.
 
+# USB VID
+각 회사를 적절히 분류할 enum 으로 USB-IF의 Vendor ID를 쓰고자 합니다.
+| Company | USB-IF Vendor ID [dec] |
+| --- | --- |
+| PEAK‐System‐Technik | 3186 |
+| Vector Informatik GmbH | 4680 |
+| KVASER AB | 3069 |
+| Robert Bosch GmbH | 4236 |
+
 # 각 회사의 드라이버 및 API
 각 회사의 드라이버들은 다음 링크에서 받을 수 있습니다. 문서 작성 시점 최신 버전도 같이 기재합니다. 
 * PEAK Device driver 4.6.1 : https://www.peak-system.com/PCAN-USB-FD.365.0.html?&L=1
